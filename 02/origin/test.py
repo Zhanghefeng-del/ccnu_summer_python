@@ -1,8 +1,8 @@
-print("1 + True =", 1 + True)
-print (1 == True) # == 判断 左右两边是否相等
-print (2 == 3) # 类型一样  值不一样
-print(0 == False)
-# print(11 + "666")
+# print("1 + True =", 1 + True)
+# print (1 == True) # == 判断 左右两边是否相等
+# print (2 == 3) # 类型一样  值不一样
+# print(0 == False)
+print(11 + "666")
 
 
 # a = 1
